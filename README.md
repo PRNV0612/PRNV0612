@@ -3,9 +3,10 @@
 
 <p align="left">
 I build across the stack: data pipelines, real-time apps, ML systems, and the
-security layer where they all meet. Penultimate-year Computer Engineering at
-VIT Vellore. I care about systems that are measured, not just shipped —
-CV(RMSE) against ASHRAE G14, sandbox escape audits, honest baselines.
+security layer where they all meet. Software engineer based in Dubai,
+Computer Engineering graduate of VIT Vellore. I care about systems that are
+measured, not just shipped — CV(RMSE) against ASHRAE G14, sandbox escape
+audits, honest baselines.
 </p>
 
 <h3 align="left">Selected work:</h3>
